@@ -1,9 +1,9 @@
-比思最新域名<br>
-http://hkcdn7.space (最新域名，如果以下都不行，嘗試這個)<br>
-http://hkcdn5.space<br>
-http://hkcdn6.space<br>
-http://45.86.208.229:8080<br>
-http://45.86.208.234:8080<br>
+比思論壇暫時關閉 <br>
+
+請到以下後備論壇瀏覽 
+https://hkcdn7.space/ <br>
+https://bbcom1.site  <br>
+
 <br>
 
 比思後備論壇域名 <br>
